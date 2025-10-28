@@ -1,4 +1,9 @@
 # Bank Management System Documentation
+## Important Note
+This project was originally developed collaboratively during my coursework in software engineering (when i did not use GitHub yet).
+The version here is a re-upload of the group project for portfolio purposes.
+I contributed to the documentation, system modeling (DFD, UML diagrams), and functional design for account management, transactions, and customer workflows.
+
 ## Overview
 This repository contains all the essential documentation, requirements, use cases, and UML diagrams for the development of a Bank Management System. The goal of this system is to streamline banking operations, improve customer experiences, and ensure secure and efficient management of bank services.
 
